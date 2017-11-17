@@ -21,6 +21,7 @@ Using Git Bash/Git CMD
 Open CSS and right click in the Navigator pane, choose Import -> choose the import source **Git/Projects from Git** -> Clone URI and add the mesacss git repository https://github.com/JGU-MESA/mesacss.git -> choose the branches you want (e.g. master and YOUR BRANCH) -> configure the local storage location for mesacss (e.g. C:\Users\user_name\CSS-Workspaces\Default\mesacss) -> choose the wizard to use for importing projects **Import as general project** -> Finish
 
 You will see the mesacss project on the Navitator pane.
+
 9. Everytime when you modify your files, using the Git Bash/Git CMD to commit and push to the remote mesacss repository.
 
 Using CSS
