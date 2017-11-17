@@ -14,16 +14,16 @@ Using Git Bash/Git CMD
    > git add mesacss/DEVICE/
 
    > git commit -m "message"   
-7. Push commits made on your local branch to the mesacss repository.
+6. Push commits made on your local branch to the mesacss repository.
    > git push origin YOUR BRANCH
 
-8. Creat the mesacss project on your CSS.
+7. Creat the mesacss project on your CSS.
 
 Open CSS and right click in the Navigator pane, choose Import -> choose the import source **Git/Projects from Git** -> Clone URI and add the mesacss git repository https://github.com/JGU-MESA/mesacss.git -> choose the branches you want (e.g. master and YOUR BRANCH) -> configure the local storage location for mesacss (e.g. C:\Users\user_name\CSS-Workspaces\Default\mesacss) -> choose the wizard to use for importing projects **Import as general project** -> Finish
 
 You will see the mesacss project on the Navitator pane.
 
-9. Everytime when you modify your files, using the Git Bash/Git CMD to commit and push to the remote mesacss repository.
+8. Everytime when you modify your files, using the Git Bash/Git CMD to commit and push to the remote mesacss repository.
 
 ##   Only when you finish a released version, you are allowed to merge to the master branch.  
 
