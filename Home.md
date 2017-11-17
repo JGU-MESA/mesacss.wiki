@@ -1,4 +1,4 @@
-**Instructions for the use of mesacss repository**\
+**Instructions for the use of mesacss repository**
 
 Using Git Bash/Git CMD
 1. Open Git CMD or Git Bash and change the current working directory to the location where you want the cloned directory to be made.
