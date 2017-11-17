@@ -34,4 +34,3 @@ Using CSS
 * On CSS right click your .opi .js .py .png .gif files and choose Copy and Paste files to the DEVICE folder.
 * Right click DEVICE folder on Navigator pane and choose Team -> Commit -> select files you want to commit and type commit message -> finish one commit.
 3. Push commits made on your local branch to the mesaepics repository. Right click the mesacss project and choose Team -> Push Branch.
-4. Only when you finish a released version, you are allowed to merge to the master branch.   
