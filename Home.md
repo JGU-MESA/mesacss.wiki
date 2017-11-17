@@ -9,10 +9,3 @@
 * Right click DEVICE folder on Navigator pane and choose Team -> Commit -> select files you want to commit and type commit message -> finish one commit
 3. Push commits made on your local branch to the mesaepics repository. Right click the mesacss project and choose Team -> Push Branch
 4. Only when you finish a released version, you are allowed to merge to the master branch.   
-
-   
-Preference add git repository https://github.com/JGU-MESA/mesacss.git
-
-File>Import>Git>Projects from Git>Clone URL >Branch selection>setting Directory (e.g. C:\Users\Bai\CSS-Workspaces\Default)>import as general project>
-
-right click>share project>
