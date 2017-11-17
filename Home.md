@@ -6,16 +6,21 @@ Using Git Bash/Git CMD
    > git clone https://github.com/JGU-MESA/mesacss.git
 3. Create your own branch and switch to your branch.
    > git branch YOUR BRANCH
-   > > git checkout YOUR BRANCH
+
+   > git checkout YOUR BRANCH
 4. * 4.1 Creat a folder for your files, naming after the device (e.g. DEVICE).
    * 4.2 Copy all your .opi .js .py .png .gif files to the DEVICE folder.
 5. Add file contents to the index and record changes to the repository.
    > git add mesacss/DEVICE/
-   > > git commit -m "message"   
+
+   > git commit -m "message"   
 7. Push commits made on your local branch to the mesacss repository.
    > git push origin YOUR BRANCH
 8. Creat the mesacss project on your CSS.
-> Open CSS and right click in the Navigator pane, choose Import -> choose the import source **Git/Projects from Git** -> Clone URI and add the mesacss git repository https://github.com/JGU-MESA/mesacss.git -> choose the branches you want (e.g. master and YOUR BRANCH) -> configure the local storage location for mesacss (e.g. C:\Users\user_name\CSS-Workspaces\Default\mesacss) -> choose the wizard to use for importing projects **Import as general project** -> Finish You will see the mesacss project on the Navitator pane.
+
+Open CSS and right click in the Navigator pane, choose Import -> choose the import source **Git/Projects from Git** -> Clone URI and add the mesacss git repository https://github.com/JGU-MESA/mesacss.git -> choose the branches you want (e.g. master and YOUR BRANCH) -> configure the local storage location for mesacss (e.g. C:\Users\user_name\CSS-Workspaces\Default\mesacss) -> choose the wizard to use for importing projects **Import as general project** -> Finish
+
+You will see the mesacss project on the Navitator pane.
 9. Everytime when you modify your files, using the Git Bash/Git CMD to commit and push to the remote mesacss repository.
 
 Using CSS
