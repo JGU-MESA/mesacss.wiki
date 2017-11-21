@@ -4,6 +4,10 @@ Using Git Bash/Git CMD
 1. Open Git CMD or Git Bash and change the current working directory to the location where you want the cloned directory to be made.
 2. Clone the mesacss repository into your local directory.
    > git clone https://github.com/JGU-MESA/mesacss.git
+
+    Clone a specific Git branch 
+   > git clone -b YOUR BRANCH https://github.com/JGU-MESA/mesacss.git
+
 3. Create your own branch and switch to your branch.
    > git branch YOUR BRANCH
 
