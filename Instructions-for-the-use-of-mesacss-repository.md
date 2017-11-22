@@ -23,7 +23,7 @@ Using Git Bash/Git CMD
 
 7. Create the mesacss project on your CSS.
 
-Open CSS and right click in the Navigator pane, choose Import -> Choose the import source **general/Existing Projexts into Workspace** -> Select root directory where you put the mesacss project in your PC and check the mesacss project -> Finish
+Open CSS and right click in the Navigator pane, choose Import -> Choose the import source **general/Existing Projects into Workspace** -> Select root directory where you put the mesacss project in your PC and check the mesacss project -> Finish
 
 You will see the mesacss project on the Navigator pane. 
 
