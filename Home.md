@@ -29,7 +29,7 @@ You will see the mesacss project on the Navigator pane.
 
 8. Everytime when you modify your files, using the Git Bash/Git CMD to commit and push to the remote mesacss repository.
 
-##   Only when you finish a released version, you are allowed to merge to the master branch.  
+##   Only when you finish a released version, you are allowed to merge to the master branch. If you have a merge conflict, please make use of [git merge strategy](https://github.com/JGU-MESA/mesaepics/wiki/Git-merge-strategy). 
 
 Using CSS
 1. Open CSS and right click in the Navigator pane, choose Import -> choose the import source **Git/Projects from Git** -> Clone URI and add the mesacss git repository https://github.com/JGU-MESA/mesacss.git -> choose the branches you want (e.g. master and YOUR BRANCH) -> configure the local storage location for mesacss (e.g. C:\Users\user_name\CSS-Workspaces\Default\mesacss) -> choose the wizard to use for importing projects **Import as general project** -> You will see an Error message "Import Projects : A .project file already exists in directory", please ignore the message and click Cancel. Use the same step 7 of "Using Git Bash/Git CMD" to open the project.
