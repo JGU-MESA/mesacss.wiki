@@ -11,6 +11,8 @@ Using Git Bash/Git CMD
 3. Create your own branch and switch to your branch.
    > git branch YOUR BRANCH
 
+when you have already created YOUR BRANCH, please fetch your branch locally
+
    > git checkout YOUR BRANCH
 4. * 4.1 Create a folder for your files, naming after the device (e.g. DEVICE).
    * 4.2 Copy all your .opi .js .py .png .gif files to the DEVICE folder.
